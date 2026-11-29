@@ -7,7 +7,7 @@ author_profile: true
 
 ## Working Papers
 
-**<a href="/files/earth-wind-fire.pdf" target="_blank" rel="noopener">Earth, Wind and Fire: Health Outcomes of Long-Range PM2.5 Transport from Amazon Fires</a>** <span style="font-size: 0.85em">(with Julio de Barros and Akiva Rube) — *Under revision at the Journal of Health Economics*</span>
+**<a href="/files/earth-wind-fire.pdf" target="_blank" rel="noopener">Earth, Wind and Fire: Health Outcomes of Long-Range PM2.5 Transport from Amazon Fires</a>** <span style="font-size: 0.85em">(with Julio de Barros and Akiva Rube)</span>
 
 <details style="margin-top: -0.5em;">
 <summary style="font-size: 0.85em; cursor: pointer;">Abstract</summary>
